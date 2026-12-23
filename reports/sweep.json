@@ -1,0 +1,112 @@
+[
+  {
+    "scenario": "kappa sweep: collusion capture vs honest distortion",
+    "sweep": [
+      {
+        "kappa": 0.3,
+        "honest_clip_rate": 0.02414568899090602,
+        "honest_top_miner_pct": 10.742922749538186,
+        "honest_gini": 0.42429998106532074,
+        "capture_at_30pct_stake": 12.74585589988174,
+        "capture_at_40pct_stake": 16.99763503109903,
+        "capture_at_45pct_stake": 19.148670002989103,
+        "capture_at_50pct_stake": 21.327089096267603,
+        "capture_at_55pct_stake": 23.47559579873489,
+        "capture_at_60pct_stake": 25.756748151627974,
+        "capture_at_70pct_stake": 30.836303998269955
+      },
+      {
+        "kappa": 0.4,
+        "honest_clip_rate": 0.03218862689922939,
+        "honest_top_miner_pct": 10.762611592976818,
+        "honest_gini": 0.42580546777072836,
+        "capture_at_30pct_stake": 0.15863761003343269,
+        "capture_at_40pct_stake": 17.32646742042194,
+        "capture_at_45pct_stake": 19.507238368774473,
+        "capture_at_50pct_stake": 21.888878640086816,
+        "capture_at_55pct_stake": 24.206846918101952,
+        "capture_at_60pct_stake": 27.108898525412272,
+        "capture_at_70pct_stake": 41.0
+      },
+      {
+        "kappa": 0.5,
+        "honest_clip_rate": 0.04506657016449066,
+        "honest_top_miner_pct": 10.818213606566363,
+        "honest_gini": 0.4269185198351386,
+        "capture_at_30pct_stake": 0.15304063784954922,
+        "capture_at_40pct_stake": 0.1949322907977371,
+        "capture_at_45pct_stake": 0.2472004194823389,
+        "capture_at_50pct_stake": 23.189929154644272,
+        "capture_at_55pct_stake": 41.0,
+        "capture_at_60pct_stake": 41.0,
+        "capture_at_70pct_stake": 41.0
+      },
+      {
+        "kappa": 0.6,
+        "honest_clip_rate": 0.06524275335530041,
+        "honest_top_miner_pct": 10.930593898132706,
+        "honest_gini": 0.4287587373566155,
+        "capture_at_30pct_stake": 0.15984199795110562,
+        "capture_at_40pct_stake": 0.21001804459113851,
+        "capture_at_45pct_stake": 41.0,
+        "capture_at_50pct_stake": 41.0,
+        "capture_at_55pct_stake": 41.0,
+        "capture_at_60pct_stake": 41.0,
+        "capture_at_70pct_stake": 41.0
+      },
+      {
+        "kappa": 0.7,
+        "honest_clip_rate": 0.08546113311147562,
+        "honest_top_miner_pct": 10.862938926382279,
+        "honest_gini": 0.43101570065207095,
+        "capture_at_30pct_stake": 0.17146290724063393,
+        "capture_at_40pct_stake": 41.0,
+        "capture_at_45pct_stake": 41.0,
+        "capture_at_50pct_stake": 41.0,
+        "capture_at_55pct_stake": 41.0,
+        "capture_at_60pct_stake": 41.0,
+        "capture_at_70pct_stake": 41.0
+      }
+    ]
+  },
+  {
+    "scenario": "beta sweep: copying/lazy dividend vs bond penalty",
+    "sweep": [
+      {
+        "beta": 0.0,
+        "copier_dividend_ratio": 1.0032355907628858,
+        "lazy75_dividend_each": 0.05109359886525304,
+        "honest75_dividend_each": 0.046811262046267045,
+        "lazy75_top10_capture_pct": 33.81691141597411
+      },
+      {
+        "beta": 0.25,
+        "copier_dividend_ratio": 1.0080288217726077,
+        "lazy75_dividend_each": 0.05172869007750601,
+        "honest75_dividend_each": 0.04489645288756228,
+        "lazy75_top10_capture_pct": 33.81691141597411
+      },
+      {
+        "beta": 0.5,
+        "copier_dividend_ratio": 1.0129388056399085,
+        "lazy75_dividend_each": 0.05244857459785506,
+        "honest75_dividend_each": 0.042733414533698014,
+        "lazy75_top10_capture_pct": 33.81691141597411
+      },
+      {
+        "beta": 0.75,
+        "copier_dividend_ratio": 1.0179694118021367,
+        "lazy75_dividend_each": 0.05327700859435357,
+        "honest75_dividend_each": 0.04025337170893606,
+        "lazy75_top10_capture_pct": 33.81691141597411
+      },
+      {
+        "beta": 1.0,
+        "copier_dividend_ratio": 1.023124617651235,
+        "lazy75_dividend_each": 0.054249273228688666,
+        "honest75_dividend_each": 0.03735427257594317,
+        "lazy75_top10_capture_pct": 33.81691141597411
+      }
+    ]
+  }
+]

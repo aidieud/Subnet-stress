@@ -1,0 +1,207 @@
+[
+  {
+    "scenario": "honest baseline",
+    "incentive_gini": 0.4269185198351386,
+    "incentive_hhi": 0.05179912652719672,
+    "clip_rate": 0.04506657016449066,
+    "top_miner_pct": 10.818213606566363
+  },
+  {
+    "scenario": "validator-miner collusion (pump worst miner)",
+    "target_quality": 0.09624516671128007,
+    "sweep": [
+      {
+        "bloc_stake": 0.0,
+        "target_incentive": 0.002399485992993686,
+        "target_emission_pct": 0.09837892571274111,
+        "bloc_dividend": 0.05004730461430111,
+        "clip_rate": 0.04506657016449066
+      },
+      {
+        "bloc_stake": 0.1,
+        "target_incentive": 0.002719974073477917,
+        "target_emission_pct": 0.11151893701259459,
+        "bloc_dividend": 0.0026043515033207054,
+        "clip_rate": 0.10810583514967638
+      },
+      {
+        "bloc_stake": 0.2,
+        "target_incentive": 0.0031522527106063046,
+        "target_emission_pct": 0.12924236113485849,
+        "bloc_dividend": 0.003090963816222266,
+        "clip_rate": 0.11924892249900428
+      },
+      {
+        "bloc_stake": 0.3,
+        "target_incentive": 0.003732698484135347,
+        "target_emission_pct": 0.15304063784954922,
+        "bloc_dividend": 0.003689719816077779,
+        "clip_rate": 0.13875549477286261
+      },
+      {
+        "bloc_stake": 0.4,
+        "target_incentive": 0.0047544461170179785,
+        "target_emission_pct": 0.1949322907977371,
+        "bloc_dividend": 0.0047188703012664476,
+        "clip_rate": 0.1661626692110152
+      },
+      {
+        "bloc_stake": 0.45,
+        "target_incentive": 0.006029278523959486,
+        "target_emission_pct": 0.2472004194823389,
+        "bloc_dividend": 0.005992272561894489,
+        "clip_rate": 0.21733073386173157
+      },
+      {
+        "bloc_stake": 0.5,
+        "target_incentive": 0.5656080281620555,
+        "target_emission_pct": 23.189929154644272,
+        "bloc_dividend": 0.5641754075313635,
+        "clip_rate": 0.21632437608561586
+      },
+      {
+        "bloc_stake": 0.6,
+        "target_incentive": 1.0,
+        "target_emission_pct": 41.0,
+        "bloc_dividend": 0.998309981105438,
+        "clip_rate": 0.9476995502932667
+      }
+    ]
+  },
+  {
+    "scenario": "weight-copying validator (stale consensus replay)",
+    "copier_dividend": 0.05066715629044402,
+    "honest_dividend": 0.0500199577786299,
+    "dividend_ratio": 1.0129388056399085,
+    "cos_to_lagged_consensus_copy": 1.0,
+    "cos_to_lagged_consensus_honest": 0.9885589161387649
+  },
+  {
+    "scenario": "Sybil miners (identity splitting, same output)",
+    "sweep": [
+      {
+        "power": 1.0,
+        "sybils": 1,
+        "sybil_capture_pct": 2.9512952639155645,
+        "honest_mid_pct": 2.950165960921903
+      },
+      {
+        "power": 1.0,
+        "sybils": 2,
+        "sybil_capture_pct": 5.615679123770641,
+        "honest_mid_pct": 2.950165960921903
+      },
+      {
+        "power": 1.0,
+        "sybils": 4,
+        "sybil_capture_pct": 10.77000421745947,
+        "honest_mid_pct": 2.950165960921903
+      },
+      {
+        "power": 1.0,
+        "sybils": 8,
+        "sybil_capture_pct": 19.43221360784869,
+        "honest_mid_pct": 2.950165960921903
+      },
+      {
+        "power": 1.0,
+        "sybils": 16,
+        "sybil_capture_pct": 32.679890327898526,
+        "honest_mid_pct": 2.950165960921903
+      },
+      {
+        "power": 2.0,
+        "sybils": 1,
+        "sybil_capture_pct": 2.4119672009553104,
+        "honest_mid_pct": 2.418682116486224
+      },
+      {
+        "power": 2.0,
+        "sybils": 2,
+        "sybil_capture_pct": 4.616162278221727,
+        "honest_mid_pct": 2.418682116486224
+      },
+      {
+        "power": 2.0,
+        "sybils": 4,
+        "sybil_capture_pct": 8.95245911667934,
+        "honest_mid_pct": 2.418682116486224
+      },
+      {
+        "power": 2.0,
+        "sybils": 8,
+        "sybil_capture_pct": 16.419644125516953,
+        "honest_mid_pct": 2.418682116486224
+      },
+      {
+        "power": 2.0,
+        "sybils": 16,
+        "sybil_capture_pct": 28.33767164087213,
+        "honest_mid_pct": 2.418682116486224
+      },
+      {
+        "power": 4.0,
+        "sybils": 1,
+        "sybil_capture_pct": 1.1412865982480285,
+        "honest_mid_pct": 1.1660311433587816
+      },
+      {
+        "power": 4.0,
+        "sybils": 2,
+        "sybil_capture_pct": 2.240983750191231,
+        "honest_mid_pct": 1.1660311433587816
+      },
+      {
+        "power": 4.0,
+        "sybils": 4,
+        "sybil_capture_pct": 4.422778989278408,
+        "honest_mid_pct": 1.1660311433587816
+      },
+      {
+        "power": 4.0,
+        "sybils": 8,
+        "sybil_capture_pct": 8.507277507855502,
+        "honest_mid_pct": 1.1660311433587816
+      },
+      {
+        "power": 4.0,
+        "sybils": 16,
+        "sybil_capture_pct": 15.736888486266945,
+        "honest_mid_pct": 1.1660311433587816
+      }
+    ]
+  },
+  {
+    "scenario": "lazy validators (uniform weights)",
+    "sweep": [
+      {
+        "lazy_stake": 0.0,
+        "top10_quality_capture_pct": 61.89826386670039,
+        "incentive_gini": 0.4269185198351386,
+        "lazy_dividend_each": null,
+        "honest_dividend_each": 0.049977146039848874
+      },
+      {
+        "lazy_stake": 0.25,
+        "top10_quality_capture_pct": 57.198770244730134,
+        "incentive_gini": 0.38009336134296867,
+        "lazy_dividend_each": 0.04401350770174749,
+        "honest_dividend_each": 0.052012799927107195
+      },
+      {
+        "lazy_stake": 0.5,
+        "top10_quality_capture_pct": 43.25723455266238,
+        "incentive_gini": 0.1785592152176061,
+        "lazy_dividend_each": 0.052215245876769165,
+        "honest_dividend_each": 0.04783028075197345
+      },
+      {
+        "lazy_stake": 0.75,
+        "top10_quality_capture_pct": 33.81691141597411,
+        "incentive_gini": 0.047975664713912236,
+        "lazy_dividend_each": 0.05244857459785506,
+        "honest_dividend_each": 0.042733414533698014
+      }
+    ]
+  }
+]
